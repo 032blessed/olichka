@@ -1,0 +1,70 @@
+index.html
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Олічка</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#fff;
+color:#111;
+}
+
+.hero{
+height:100vh;
+background:url('НАЗВА_ПЕРШОГО_ФОТО.jpg') center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero div{
+background:rgba(0,0,0,.4);
+padding:30px;
+border-radius:20px;
+}
+
+h1{
+font-size:60px;
+margin:0;
+}
+
+p{
+font-size:20px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+padding:40px;
+}
+
+.gallery img{
+width:100%;
+border-radius:15px;
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+<div>
+<h1>Олічка</h1>
+<p>Любешівська красуня, яка покоряє серця Львову і не тільки</p>
+</div>
+</section>
+
+<section class="gallery">
+<img src="photo_2026-06-05_22-26-27.jpg">
+<img src="photo_2025-06-05_22-26-31.jpg">
+</section>
+
+</body>
+</html>
